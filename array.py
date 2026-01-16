@@ -27,5 +27,5 @@ h='hello world'
 print(h[2])
 #h[2]='g' #strings are immutable
 print(h)
-l="😁".join(['h','e','l','l','o',' ','g','a','y','s'])
+l="😁".join(['h','e','l','l','o'])
 print(l)
